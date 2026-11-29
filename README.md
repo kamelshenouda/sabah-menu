@@ -166,7 +166,7 @@ Extra fields that shape the menu:
 | Field | Where | What it does |
 |---|---|---|
 | `units` | dish | The one unit the dish is sold in: `"kg"` (كيلو), `"box"` (علبة), `"tray"` (صينية), `"bag"` (كيس) or `"piece"`. A dish has one unit, so there is no choice to make (a box of a dish sold by weight is only its packaging). Amounts go up by 0.5 for kilos and by 1 otherwise. |
-| `count` | dish | Roughly what one unit holds, shown on the dish page and in the order as the amount changes: `{ "n": 4, "ar": "صدور", "en": "breasts" }` (a kilo ≈ 4 breasts) or `{ "n": 500, "ar": "جم", "en": "g" }` (a box ≈ 500 g). |
+| `count` | dish | Roughly what one unit holds, shown on the dish page and in the order as the amount changes: `{ "n": 4, "ar": "صدور", "en": "breasts" }` (a kilo ≈ 4 breasts) or `{ "n": 500, "ar": "جم", "en": "g" }` (a box ≈ 500 g). Add `max` for a range (`"n": 25, "max": 30` → "25–30 صباع"), `"or": true` when it is one cut or the other ("4 أو 8 قطع"), and `pl`, the Arabic plural used for 3–10 ("8 قطع" but "20 قطعة"). |
 | `feeds` | dish | How many people one unit feeds, when it differs from `portions` (e.g. a box of 12 samosa feeds 4). |
 | `piece` | dish | For a dish sold by the piece: its own word and how many people one feeds, e.g. `{ "ar": "فرخة", "en": "whole chicken", "feeds": 4 }`, `{ "ar": "بيضة", "en": "egg", "feeds": 0.5 }`. |
 | `ready` | section or dish | `"cook"` or `"eat"`. Shows the "ready to cook" / "ready to eat" tag and feeds those filters. A dish's own value wins. Butcherista sections with raw or frozen products are marked `"cook"`. |

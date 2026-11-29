@@ -468,8 +468,13 @@
     const hit = byId.get(id);
     const c = hit && hit.item.count;
     if (!c || !qty) return "";
-    const n = Math.round(c.n * qty);
-    return lang === "ar" ? `حوالي ${n} ${c.ar}` : `≈ ${n} ${c.en}`;
+    // `max` gives a range ("25–30 صباع"); with `or` it is one cut or the other ("4 أو 8 قطع").
+    const lo = Math.round(c.n * qty), hi = c.max ? Math.round(c.max * qty) : lo;
+    let n = String(lo);
+    if (c.max) n += (c.or ? (lang === "ar" ? " أو " : " or ") : "–") + hi;
+    // Arabic counts 3–10 take the plural ("8 قطع"), 11 and up the singular ("20 قطعة").
+    const word = c.pl && hi >= 3 && hi <= 10 ? c.pl : c.ar;
+    return lang === "ar" ? `حوالي ${n} ${word}` : `≈ ${n} ${c.en}`;
   }
   // "الكيلو حوالي 4 صدور · لكل كيلو حوالي 4 أفراد"
   function unitHint(id, u, lang = state.lang) {
