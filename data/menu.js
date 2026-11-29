@@ -5396,8 +5396,8 @@ window.SABAH_MENU = {
        "id": "b71",
        "ar": "صوص التيكساس",
        "en": "Texas Sauce",
-       "img": "assets/butcherista/thumbs/dce9d1e7-4e56-433c-8c63-e9021c0bd1b0.webp",
-       "full": "assets/butcherista/full/dce9d1e7-4e56-433c-8c63-e9021c0bd1b0.webp",
+       "img": "assets/kitchen/thumbs/b71.webp",
+       "full": "assets/kitchen/full/b71.webp",
        "cal": {
         "ar": "~٢٢٠ سعرة/١٠٠جم (تقديري)",
         "en": "~220 kcal/100g (estimated)"
