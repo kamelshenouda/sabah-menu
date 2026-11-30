@@ -5481,8 +5481,8 @@ window.SABAH_MENU = {
        "id": "b72",
        "ar": "طحينة",
        "en": "Tahina Sauce",
-       "img": "assets/butcherista/thumbs/59e5e201-d6b5-447f-8bd2-289ea58299a2.webp",
-       "full": "assets/butcherista/full/59e5e201-d6b5-447f-8bd2-289ea58299a2.webp",
+       "img": "assets/kitchen/thumbs/b72.webp",
+       "full": "assets/kitchen/full/b72.webp",
        "cal": {
         "ar": "~٥٩٥ سعرة/١٠٠جم (تقديري)",
         "en": "~595 kcal/100g (estimated)"
