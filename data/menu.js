@@ -5496,8 +5496,8 @@ window.SABAH_MENU = {
        "id": "b73",
        "ar": "تومية",
        "en": "Thomia Sauce",
-       "img": "assets/butcherista/thumbs/78e09b19-dad8-45f2-9d41-82fe4ad41cad.webp",
-       "full": "assets/butcherista/full/78e09b19-dad8-45f2-9d41-82fe4ad41cad.webp",
+       "img": "assets/kitchen/thumbs/b73.webp",
+       "full": "assets/kitchen/full/b73.webp",
        "cal": {
         "ar": "~٦٨٠ سعرة/١٠٠جم (صوص زيتي — تقديري)",
         "en": "~680 kcal/100g (oil-based sauce — estimated)"
