@@ -5511,8 +5511,8 @@ window.SABAH_MENU = {
        "id": "b74",
        "ar": "طماطم شرائح",
        "en": "Tomatoes Slices",
-       "img": "assets/butcherista/thumbs/394cf96b-ee28-470c-b138-261b3edf6159.webp",
-       "full": "assets/butcherista/full/394cf96b-ee28-470c-b138-261b3edf6159.webp",
+       "img": "assets/kitchen/thumbs/b74.webp",
+       "full": "assets/kitchen/full/b74.webp",
        "cal": {
         "ar": "~١٨ سعرة/١٠٠جم (تقديري)",
         "en": "~18 kcal/100g (estimated)"
