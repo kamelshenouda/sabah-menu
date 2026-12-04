@@ -5541,8 +5541,8 @@ window.SABAH_MENU = {
        "id": "b76",
        "ar": "مارشملو",
        "en": "Marshmallow",
-       "img": "assets/butcherista/thumbs/ef460183-ed39-4b5e-bced-ddd5ea04d12e.webp",
-       "full": "assets/butcherista/full/ef460183-ed39-4b5e-bced-ddd5ea04d12e.webp",
+       "img": "assets/kitchen/thumbs/b76.webp",
+       "full": "assets/kitchen/full/b76.webp",
        "cal": {
         "ar": "~٤٠٠ سعرة/١٠٠جم (تقديري)",
         "en": "~400 kcal/100g (estimated)"
