@@ -5526,8 +5526,8 @@ window.SABAH_MENU = {
        "id": "b75",
        "ar": "بصل شرائح",
        "en": "Onions Slices",
-       "img": "assets/butcherista/thumbs/60a58627-a02e-4a9f-93a1-8f80c60537a9.webp",
-       "full": "assets/butcherista/full/60a58627-a02e-4a9f-93a1-8f80c60537a9.webp",
+       "img": "assets/kitchen/thumbs/b75.webp",
+       "full": "assets/kitchen/full/b75.webp",
        "cal": {
         "ar": "~٤٠ سعرة/١٠٠جم (تقديري)",
         "en": "~40 kcal/100g (estimated)"
