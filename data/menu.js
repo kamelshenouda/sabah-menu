@@ -470,7 +470,13 @@ window.SABAH_MENU = {
        ],
        "units": [
         "kg"
-       ]
+       ],
+       "count": {
+        "n": 15,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع"
+       }
       },
       {
        "id": "k100",
@@ -485,7 +491,13 @@ window.SABAH_MENU = {
        ],
        "units": [
         "kg"
-       ]
+       ],
+       "count": {
+        "n": 15,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع"
+       }
       },
       {
        "id": "k101",
@@ -765,11 +777,10 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 20,
-        "ar": "قطعة",
-        "en": "pieces",
-        "pl": "قطع",
-        "draft": true
+        "n": 50,
+        "ar": "كرة",
+        "en": "balls",
+        "pl": "كور"
        }
       },
       {
