@@ -194,9 +194,12 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 4,
-        "ar": "صدور",
-        "en": "breasts"
+        "n": 30,
+        "ar": "شريحة",
+        "en": "strips",
+        "max": 40,
+        "pl": "شرائح",
+        "draft": true
        }
       },
       {
@@ -274,7 +277,14 @@ window.SABAH_MENU = {
        ],
        "units": [
         "kg"
-       ]
+       ],
+       "count": {
+        "n": 20,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع",
+        "draft": true
+       }
       },
       {
        "id": "k14",
@@ -404,9 +414,12 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 4,
-        "ar": "صدور",
-        "en": "breasts"
+        "n": 30,
+        "ar": "شريحة",
+        "en": "strips",
+        "max": 40,
+        "pl": "شرائح",
+        "draft": true
        }
       },
       {
@@ -444,8 +457,11 @@ window.SABAH_MENU = {
        ],
        "count": {
         "n": 8,
-        "ar": "قطع",
-        "en": "pieces"
+        "ar": "قطعة",
+        "en": "pieces",
+        "max": 10,
+        "pl": "قطع",
+        "draft": true
        }
       },
       {
@@ -693,9 +709,11 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 6,
-        "ar": "قطع",
-        "en": "pieces"
+        "n": 20,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع",
+        "draft": true
        }
       },
       {
@@ -754,10 +772,11 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 12,
+        "n": 20,
         "ar": "قطعة",
         "en": "pieces",
-        "pl": "قطع"
+        "pl": "قطع",
+        "draft": true
        }
       },
       {
@@ -823,9 +842,11 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 4,
-        "ar": "قطع",
-        "en": "pieces"
+        "n": 5,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع",
+        "draft": true
        }
       },
       {
@@ -844,7 +865,10 @@ window.SABAH_MENU = {
        "count": {
         "n": 15,
         "ar": "سمكة",
-        "en": "fish"
+        "en": "fish",
+        "max": 20,
+        "pl": "سمكات",
+        "draft": true
        }
       },
       {
@@ -861,9 +885,12 @@ window.SABAH_MENU = {
         "kg"
        ],
        "count": {
-        "n": 4,
-        "ar": "سمكات",
-        "en": "fish"
+        "n": 3,
+        "ar": "سمكة",
+        "en": "fish",
+        "max": 4,
+        "pl": "سمكات",
+        "draft": true
        }
       },
       {
@@ -878,7 +905,14 @@ window.SABAH_MENU = {
        ],
        "units": [
         "kg"
-       ]
+       ],
+       "count": {
+        "n": 5,
+        "ar": "قطعة",
+        "en": "pieces",
+        "pl": "قطع",
+        "draft": true
+       }
       },
       {
        "id": "k118",
@@ -896,7 +930,9 @@ window.SABAH_MENU = {
        "count": {
         "n": 40,
         "ar": "حباية",
-        "en": "pieces"
+        "en": "pieces",
+        "max": 50,
+        "draft": true
        }
       },
       {
@@ -911,7 +947,15 @@ window.SABAH_MENU = {
        ],
        "units": [
         "kg"
-       ]
+       ],
+       "count": {
+        "n": 5,
+        "ar": "قطعة",
+        "en": "pieces",
+        "max": 7,
+        "pl": "قطع",
+        "draft": true
+       }
       }
      ],
      "healthy": true
