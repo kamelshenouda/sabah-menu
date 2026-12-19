@@ -268,6 +268,53 @@ export async function loadIdeas(status) {
   return ideas.filter(Boolean).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
+// ---------- Approved ideas index ----------
+// The menu loads approved ideas on every visit. Listing the store each time used up Vercel Blob's
+// free monthly allowance of "advanced" operations (list and put count; plain reads of a public
+// file don't). So approved ideas are also kept together in one public file, which visits read
+// directly. Only sharing an idea and approving or removing one touch the store.
+const APPROVED_INDEX = "ideas/approved-index.json";
+
+// The store's public address, worked out from its token (vercel_blob_rw_<storeId>_<secret>).
+// BLOB_PUBLIC_BASE_URL can set it directly instead.
+export function publicBase() {
+  if (process.env.BLOB_PUBLIC_BASE_URL) return process.env.BLOB_PUBLIC_BASE_URL.replace(/\/$/, "");
+  const storeId = (process.env.BLOB_READ_WRITE_TOKEN || "").split("_")[3];
+  return storeId ? `https://${storeId.toLowerCase()}.public.blob.vercel-storage.com` : null;
+}
+
+export async function saveApprovedIndex(ideas) {
+  await put(APPROVED_INDEX, JSON.stringify({ updatedAt: new Date().toISOString(), ideas }), {
+    access: "public",
+    contentType: "application/json",
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    cacheControlMaxAge: 60,
+  });
+}
+
+// Approved ideas, newest first, from the index file. If the file isn't there yet, it is built
+// once from the store's list.
+export async function loadApproved() {
+  const base = publicBase();
+  if (base) {
+    try {
+      const r = await fetch(`${base}/${APPROVED_INDEX}`, { cache: "no-store" });
+      if (r.ok) {
+        const { ideas } = await r.json();
+        if (Array.isArray(ideas)) return ideas;
+      } else if (r.status !== 404) {
+        throw new Error(`index ${r.status}`);
+      }
+    } catch (e) {
+      console.warn("approved index read failed", e.message);
+    }
+  }
+  const ideas = await loadIdeas("approved");
+  await saveApprovedIndex(ideas).catch((e) => console.warn("approved index save failed", e.message));
+  return ideas;
+}
+
 // Also deletes the cover image unless the idea is moving on (being approved).
 export async function removeIdea(idea, { keepCover = false } = {}) {
   await del(keepCover || !idea.cover ? [idea._blob] : [idea._blob, idea.cover]);

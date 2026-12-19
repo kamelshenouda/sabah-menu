@@ -2,7 +2,7 @@
 // POST /api/ideas  → { url, name, note } shares a new idea; it waits for approval before it shows up
 import {
   cors, fail, parseLink, readPost, saveCover, describe,
-  newId, saveIdea, loadIdeas, publicIdea, MAX_PENDING,
+  newId, saveIdea, loadIdeas, loadApproved, publicIdea, MAX_PENDING,
 } from "./_lib.js";
 
 export const config = { maxDuration: 60 };
@@ -11,7 +11,7 @@ export default async function handler(req, res) {
   if (cors(req, res)) return;
 
   if (req.method === "GET") {
-    const ideas = await loadIdeas("approved");
+    const ideas = await loadApproved();
     res.setHeader("Cache-Control", "s-maxage=20, stale-while-revalidate=60");
     return res.status(200).json({ ok: true, ideas: ideas.map(publicIdea) });
   }
@@ -25,7 +25,7 @@ export default async function handler(req, res) {
   const link = parseLink(body.url);
   if (!link) return fail(res, 400, "unsupported_link");
 
-  const [pending, approved] = await Promise.all([loadIdeas("pending"), loadIdeas("approved")]);
+  const [pending, approved] = await Promise.all([loadIdeas("pending"), loadApproved()]);
   const existing = [...pending, ...approved].find((i) => i.url === link.url);
   if (existing) return res.status(200).json({ ok: true, duplicate: true, idea: publicIdea(existing) });
   if (pending.length >= MAX_PENDING) return fail(res, 429, "too_many_pending");
